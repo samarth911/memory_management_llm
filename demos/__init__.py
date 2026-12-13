@@ -1,0 +1,1 @@
+"""Independent CLI implementations of the MEMORA demonstrations."""
